@@ -176,6 +176,7 @@ nav_order: 2
 <!-- Liang Zheng -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/liang_zheng.jpg' | relative_url }}"
+             onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Liang Zheng">
     <h4 style="font-size: 1em; margin-top: 10px;">Liang Zheng (郑梁)</h4>
@@ -187,6 +188,7 @@ nav_order: 2
 <!-- Jianwen He -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/jianwen_he.jpg' | relative_url }}"
+             onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Jianwen He">
     <h4 style="font-size: 1em; margin-top: 10px;">Jianwen He (贺建文)</h4>
@@ -198,6 +200,7 @@ nav_order: 2
   <!-- Meiling Fu -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/meiling_fu.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Meiling Fu">
     <h4 style="font-size: 1em; margin-top: 10px;">Meiling Fu (付美玲)</h4>
@@ -209,6 +212,7 @@ nav_order: 2
   <!-- Xiaoran Sun -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/xiaoran_sun.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Xiaoran Sun">
     <h4 style="font-size: 1em; margin-top: 10px;">Xiaoran Sun (孙小冉)</h4>
@@ -220,6 +224,7 @@ nav_order: 2
   <!-- Bo Yu -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/bo_yu.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Bo Yu">
     <h4 style="font-size: 1em; margin-top: 10px;">Bo Yu (于波)</h4>
@@ -237,6 +242,7 @@ nav_order: 2
   <!-- Jiaqi Chen -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/jiaqi_chen.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 70% 50%;border-radius: 50%;"
          alt="Jiaqi Chen">
     <h4 style="font-size: 1em; margin-top: 10px;">Jiaqi Chen (陈嘉祺)</h4>
@@ -245,6 +251,7 @@ nav_order: 2
   <!-- Ke Huang -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/ke_huang.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Ke Huang">
     <h4 style="font-size: 1em; margin-top: 10px;">Ke Huang (黄可)</h4>
@@ -253,6 +260,7 @@ nav_order: 2
   <!-- Ailing Ma -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/ailing_ma.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Ailing Ma">
     <h4 style="font-size: 1em; margin-top: 10px;">Ailing Ma (马爱玲)</h4>
@@ -261,6 +269,7 @@ nav_order: 2
   <!-- Rui Huang -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/rui_huang.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover;object-position: 50% 50%; border-radius: 50%;"
          alt="Rui Huang">
     <h4 style="font-size: 1em; margin-top: 10px;">Rui Huang (黄锐)</h4>
@@ -269,6 +278,7 @@ nav_order: 2
   <!-- Hao Zhang -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/hao_zhang.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 40% 50%;border-radius: 50%;"
          alt="Hao Zhang">
     <h4 style="font-size: 1em; margin-top: 10px;">Hao Zhang (张好)</h4>
@@ -277,6 +287,7 @@ nav_order: 2
   <!-- Xi Yin -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/xi_yin.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 30% 50%;border-radius: 50%;"
          alt="Xi Yin">
     <h4 style="font-size: 1em; margin-top: 10px;">Xi Yin (尹茜)</h4>
@@ -285,6 +296,7 @@ nav_order: 2
   <!-- Lisha Yu -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/lisha_yu.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 7 0% 50%; border-radius: 50%;"
          alt="Lisha Yu">
     <h4 style="font-size: 1em; margin-top: 10px;">Lisha Yu (余莉莎)</h4>
@@ -293,6 +305,7 @@ nav_order: 2
   <!-- Shuang Liu -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/shuang_liu.jpg' | relative_url }}"
+                   onerror="this.onerror=null; this.src='{{ '/assets/img/pear.jpg' | relative_url }}';"
          style="width: 180px; height: 180px; object-fit: cover;object-position: 50% 50%; border-radius: 50%;"
          alt="Shuang Liu">
     <h4 style="font-size: 1em; margin-top: 10px;">Shuang Liu (刘爽)</h4>
