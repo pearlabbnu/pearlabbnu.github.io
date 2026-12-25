@@ -213,7 +213,7 @@ nav_order: 2
          alt="Xiaoran Sun">
     <h4 style="font-size: 1em; margin-top: 10px;">Xiaoran Sun (孙小冉)</h4>
     <div style="font-size: 0.9em; color: #888;">
-      To be updated (XX)
+      Clinical and Counseling Psychology (2029)
     </div>
   </div>
 
