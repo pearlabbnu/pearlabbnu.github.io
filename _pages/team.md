@@ -252,7 +252,7 @@ nav_order: 2
 
   <!-- Ailing Ma -->
   <div style="width: 180px; text-align: center;">
-    <img src="{{ '/assets/img/maling_ma.jpg' | relative_url }}"
+    <img src="{{ '/assets/img/ailing_ma.jpg' | relative_url }}"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
          alt="Ailing Ma">
     <h4 style="font-size: 1em; margin-top: 10px;">Ailing Ma (马爱玲)</h4>
