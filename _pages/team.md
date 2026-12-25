@@ -48,6 +48,21 @@ nav_order: 2
   </div>
 </div>
 
+<!-- Jing Luo -->
+<div style="display: flex; align-items: center; gap: 30px; margin-bottom: 40px;">
+  <div style="flex: 0 0 180px;">
+    <img src="{{ '/assets/img/jing_luo.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover;object-position: 50% 50%; border-radius: 50%"
+         alt="Jing Luo">
+    <h4 style="font-size: 1em; margin-top: 10px;">Jing Luo (罗静), M.A.</h4>
+  </div>
+  <div style="flex: 1;">
+    <p>
+      Jing Luo is a first-year doctoral student in the Doctor of Applied Psychology (DAP) program at Beijing Normal University, with a specialization in student mental health. She received dual B.S. degrees in Psychology from the Australian National University and Southwest University in 2021, an M.A. in Developmental Psychology from Teachers College, Columbia University in 2022, and an M.A. in Counseling for Mental Health and Wellness from New York University in 2024.  Broadly, her research focuses on child and adolescent mental health and psychosocial adjustment. She is particularly interested in the developmental pathways linking family environments, school adjustment, and adolescents’ emotional and behavioral functioning. Her research interests also include risk and protective factors associated with developmental trajectories of mental health and psychopathology, with the broader goal of informing evidence-based prevention and intervention.
+    </p>
+  </div>
+</div>
+
 <!-- Qing Zhao -->
 <div style="display: flex; align-items: center; gap: 30px; margin-bottom: 40px;">
   <div style="flex: 0 0 180px;">
@@ -179,6 +194,39 @@ nav_order: 2
       Psychometrics and Human Resource Management (2027)
     </div>
   </div>
+
+  <!-- Meiling Fu -->
+  <div style="width: 180px; text-align: center;">
+    <img src="{{ '/assets/img/meiling_fu.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
+         alt="Meiling Fu">
+    <h4 style="font-size: 1em; margin-top: 10px;">Meiling Fu (付美玲)</h4>
+    <div style="font-size: 0.9em; color: #888;">
+      Brand, Advertising and Consumer Psychology (2028)
+    </div>
+  </div>
+
+  <!-- Xiaoran Sun -->
+  <div style="width: 180px; text-align: center;">
+    <img src="{{ '/assets/img/xiaoran_sun.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
+         alt="Xiaoran Sun">
+    <h4 style="font-size: 1em; margin-top: 10px;">Xiaoran Sun (孙小冉)</h4>
+    <div style="font-size: 0.9em; color: #888;">
+      To be updated (XX)
+    </div>
+  </div>
+
+  <!-- Bo Yu -->
+  <div style="width: 180px; text-align: center;">
+    <img src="{{ '/assets/img/bo_yu.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
+         alt="Bo Yu">
+    <h4 style="font-size: 1em; margin-top: 10px;">Bo Yu (于波)</h4>
+    <div style="font-size: 0.9em; color: #888;">
+      Clinical and Counseling Psychology (2029)
+    </div>
+  </div>
   
   </div>
 
@@ -186,20 +234,36 @@ nav_order: 2
 ### Undergraduate Research Assistants
 <div style="display: flex; flex-wrap: wrap; gap: 35px; margin-bottom: 40px;">
 
-  <!-- Rui Huang -->
-  <div style="width: 180px; text-align: center;">
-    <img src="{{ '/assets/img/rui_huang.jpg' | relative_url }}"
-         style="width: 180px; height: 180px; object-fit: cover;object-position: 50% 50%; border-radius: 50%;"
-         alt="Rui Huang">
-    <h4 style="font-size: 1em; margin-top: 10px;">Rui Huang (黄锐)</h4>
-  </div>
-
   <!-- Jiaqi Chen -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/jiaqi_chen.jpg' | relative_url }}"
          style="width: 180px; height: 180px; object-fit: cover; object-position: 70% 50%;border-radius: 50%;"
          alt="Jiaqi Chen">
     <h4 style="font-size: 1em; margin-top: 10px;">Jiaqi Chen (陈嘉祺)</h4>
+  </div>
+
+  <!-- Ke Huang -->
+  <div style="width: 180px; text-align: center;">
+    <img src="{{ '/assets/img/ke_huang.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
+         alt="Ke Huang">
+    <h4 style="font-size: 1em; margin-top: 10px;">Ke Huang (黄可)</h4>
+  </div>
+
+  <!-- Ailing Ma -->
+  <div style="width: 180px; text-align: center;">
+    <img src="{{ '/assets/img/maling_ma.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
+         alt="Ailing Ma">
+    <h4 style="font-size: 1em; margin-top: 10px;">Ailing Ma (马爱玲)</h4>
+  </div>
+
+  <!-- Rui Huang -->
+  <div style="width: 180px; text-align: center;">
+    <img src="{{ '/assets/img/rui_huang.jpg' | relative_url }}"
+         style="width: 180px; height: 180px; object-fit: cover;object-position: 50% 50%; border-radius: 50%;"
+         alt="Rui Huang">
+    <h4 style="font-size: 1em; margin-top: 10px;">Rui Huang (黄锐)</h4>
   </div>
 
   <!-- Hao Zhang -->
@@ -218,14 +282,6 @@ nav_order: 2
     <h4 style="font-size: 1em; margin-top: 10px;">Xi Yin (尹茜)</h4>
   </div>
 
-  <!-- Ke Huang -->
-  <div style="width: 180px; text-align: center;">
-    <img src="{{ '/assets/img/ke_huang.jpg' | relative_url }}"
-         style="width: 180px; height: 180px; object-fit: cover; object-position: 50% 50%;border-radius: 50%;"
-         alt="Ke Huang">
-    <h4 style="font-size: 1em; margin-top: 10px;">Ke Huang (黄可)</h4>
-  </div>
-
   <!-- Lisha Yu -->
   <div style="width: 180px; text-align: center;">
     <img src="{{ '/assets/img/lisha_yu.jpg' | relative_url }}"
@@ -241,6 +297,7 @@ nav_order: 2
          alt="Shuang Liu">
     <h4 style="font-size: 1em; margin-top: 10px;">Shuang Liu (刘爽)</h4>
   </div>
+
   
   </div>
 
